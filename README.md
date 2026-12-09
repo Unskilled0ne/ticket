@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `ticket` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # ticket
 
 **Capability URLs signed and expiring — parameter tampering proven blocked both ways in CI.**
